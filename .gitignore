@@ -1,0 +1,9 @@
+/target
+/SodaTray.exe
+/SodaTray.exe.old
+/SodaTray.exe.new
+/sodatray_config.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
